@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi-Agent Handoff Coding"
+  short_description: "Verified coding with durable handoffs"
+  default_prompt: "Use $multi-agent-handoff-coding to complete this coding task with scoped implementation, validation, project memory updates, handoff documentation, and privacy-safe public summaries."
